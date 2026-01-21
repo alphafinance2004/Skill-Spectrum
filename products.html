@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkillSpectrum | Programs</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+    // Password protection
+    if (localStorage.getItem("authenticated") !== "true") {
+        window.location.href = "login.html";
+    }
+    </script>
+</head>
+<body>
+
+<h2 style="text-align:center;">Our Learning Programs</h2>
+
+<div class="product-container">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+        <img src="images/coding.jpg" alt="Coding for All">
+        <h3>Coding for All</h3>
+        <p>
+            Beginner-friendly coding lessons use visual and game-based learning
+            to help autistic children build logical thinking and problem-solving
+            skills through simple, step-by-step guidance.
+        </p>
+        <p class="price">PKR 10,000</p>
+        <input type="number" min="1" max="50" value="1" id="q1">
+        <button onclick="addToCart('Coding for All',10000,q1.value)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+        <img src="images/art.jpg" alt="Art and Craft">
+        <h3>Art & Craft</h3>
+        <p>
+            Art activities like drawing, painting, and digital art encourage
+            self-expression, support emotional development, and build creativity
+            and confidence in a sensory-friendly environment.
+        </p>
+        <p class="price">PKR 12,000</p>
+        <input type="number" min="1" max="50" value="1" id="q2">
+        <button onclick="addToCart('Art & Craft',12000,q2.value)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+        <img src="images/communication.jpg" alt="Communication Skill">
+        <h3>Communication Skill</h3>
+        <p>
+            The communication program helps autistic children develop social skills,
+            emotional expression, and confidence through repetition and visual cues.
+        </p>
+        <p class="price">PKR 8,000</p>
+        <input type="number" min="1" max="50" value="1" id="q3">
+        <button onclick="addToCart('Communication Skill',8000,q3.value)">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+        <img src="images/bundle.jpg" alt="SkillSpectrum Bundle">
+        <h3>SkillSpectrum Learning Bundle</h3>
+        <p>
+            The SkillSpectrum Learning Bundle includes all programs, offers personalized
+            learning paths, and provides a progress-tracking dashboard for parents.
+        </p>
+        <p class="price">PKR 25,000</p>
+        <input type="number" min="1" max="50" value="1" id="q4">
+        <button onclick="addToCart('SkillSpectrum Bundle',25000,q4.value)">Add to Cart</button>
+    </div>
+
+</div>
+
+<!-- Go to checkout -->
+<div style="text-align:center; margin-top:20px;">
+    <a href="checkout.html" class="btn">Go to Checkout</a>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

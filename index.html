@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkillSpectrum | Skills for Every Spectrum</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+    if (localStorage.getItem("authenticated") !== "true") {
+        window.location.href = "login.html";
+    }
+    </script>
+</head>
+<body class="home-page">
+
+<div class="hero">
+    <div class="hero-overlay">
+        <h1>🌕 SkillSpectrum</h1>
+        <p class="hero-tagline">Skills for Every Spectrum</p>
+
+        <p class="hero-text">
+            SkillSpectrum is a learning platform designed specifically for autistic children.
+            We provide practical and creative skills like coding, art, communication,
+            and daily life tasks using interactive and personalized learning.
+        </p>
+
+        <a href="products.html" class="hero-btn">Explore Programs</a>
+    </div>
+</div>
+
+<div style="text-align:center; margin:20px;">
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script>
+function logout() {
+    localStorage.removeItem("authenticated");
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

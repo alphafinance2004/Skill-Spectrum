@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkillSpectrum | Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+    // Password protection
+    if (localStorage.getItem("authenticated") !== "true") {
+        window.location.href = "login.html";
+    }
+    </script>
+</head>
+<body class="checkout-page">
+
+<h2 style="text-align:center;">Checkout</h2>
+
+<div id="cart"></div>
+<h3 id="total" style="text-align:center; margin-top:20px;"></h3>
+
+<div style="text-align:center; margin-top:20px;">
+    <button class="btn">Proceed to Payment (Future)</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
